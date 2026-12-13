@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload a mod — MODVERSE</title>
+  <meta name="description" content="Publish your game modification on MODVERSE. Reach 94 million players and keep 90% of every donation.">
+  <meta name="theme-color" content="#07070b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/overlays.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MODVERSE home">
+        <span class="logo-mark"><span>M</span></span>
+        <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="explore.html">Explore</a>
+        <a class="nav-link" href="index.html#categories">Categories</a>
+        <a class="nav-link" href="index.html#creators">Creators</a>
+        <a class="nav-link" href="index.html#premium">Premium</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" data-search-open aria-label="Search mods">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Search mods</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn search-icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="btn btn--ghost btn--sm signin-btn" data-demo-toast data-message="Demo mode: accounts are disabled in this showcase build.">Sign in</button>
+        <a class="btn btn--primary btn--sm" href="upload.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span class="btn-label">Upload mod</span>
+        </a>
+        <button class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav container" aria-label="Mobile">
+      <a href="explore.html" data-nav>Explore mods <span>→</span></a>
+      <a href="index.html#categories">Categories <span>→</span></a>
+      <a href="index.html#creators">Creators <span>→</span></a>
+      <a href="index.html#premium">Premium <span>→</span></a>
+      <a href="upload.html">Upload a mod <span>→</span></a>
+      <a class="btn btn--primary" href="explore.html">Browse marketplace</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+          <span>Creator studio</span>
+        </nav>
+        <div class="page-head-row">
+          <div>
+            <span class="eyebrow">Creator studio</span>
+            <h1 class="page-title">Publish your <span class="grad-text">mod</span>.</h1>
+            <p class="page-sub">Reach 94 million players across 642 games. Keep 90% of every donation and ship updates straight to your community.</p>
+          </div>
+          <div class="page-head-stats">
+            <div><strong>90%</strong><span>Revenue share</span></div>
+            <div><strong>24h</strong><span>Avg. review</span></div>
+            <div><strong>94M</strong><span>Players</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:14px">
+      <div class="container">
+        <div class="upload-layout">
+          <div class="form-panel">
+            <form id="uploadForm" autocomplete="off">
+              <div class="form-section" style="margin-top:0;padding-top:0;border-top:0">
+                <div class="form-section__title"><span>1</span> The essentials</div>
+
+                <div class="field">
+                  <label for="modTitle">Mod title <span class="req">*</span><small>Max 60 characters</small></label>
+                  <input type="text" id="modTitle" name="title" maxlength="60" placeholder="e.g. Neon Drift Overhaul" required>
+                  <p class="hint">Make it memorable. Avoid version numbers and ALL CAPS.</p>
+                </div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="modGame">Game <span class="req">*</span></label>
+                    <input type="text" id="modGame" name="game" list="gameList" placeholder="Start typing a game…" required>
+                    <datalist id="gameList"></datalist>
+                  </div>
+                  <div class="field">
+                    <label for="modCategory">Category <span class="req">*</span></label>
+                    <select id="modCategory" name="category" required>
+                      <option value="">Select a category</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="modShort">Short description <span class="req">*</span><small>Shown on cards</small></label>
+                  <input type="text" id="modShort" name="short" maxlength="120" placeholder="One sentence that sells the experience." required>
+                </div>
+
+                <div class="field">
+                  <label for="modFull">Full description <span class="req">*</span><small>Markdown supported</small></label>
+                  <textarea id="modFull" name="description" placeholder="What does your mod change? What's included? Any compatibility notes?" required></textarea>
+                  <p class="hint">Aim for 150–600 words. Mention installation steps and known conflicts.</p>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <div class="form-section__title"><span>2</span> Files &amp; version</div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="modVersion">Version <span class="req">*</span></label>
+                    <input type="text" id="modVersion" name="version" placeholder="1.0.0" pattern="[0-9]+(\.[0-9]+)*" required>
+                  </div>
+                  <div class="field">
+                    <label for="modLicense">License</label>
+                    <select id="modLicense" name="license">
+                      <option value="free">Free · attribution</option>
+                      <option value="mit">MIT</option>
+                      <option value="gpl">GNU GPL v3</option>
+                      <option value="cc">Creative Commons BY-NC</option>
+                      <option value="custom">Custom license</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="modTags">Tags <span class="req">*</span><small>Comma separated · max 6</small></label>
+                  <input type="text" id="modTags" name="tags" placeholder="Vehicles, Physics, 4K Textures" required>
+                </div>
+
+                <div class="field">
+                  <label>Cover image <span class="req">*</span></label>
+                  <label class="dropzone" data-dropzone>
+                    <input type="file" accept="image/png,image/jpeg,image/webp" data-file-input>
+                    <span class="dropzone__icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+                    </span>
+                    <strong>Drop your cover art here</strong>
+                    <span>or <b>browse files</b> — PNG, JPG or WebP · 1920×1080 · max 8 MB</span>
+                    <span class="js-file-name" style="color:var(--violet-soft);font-size:.68rem"></span>
+                  </label>
+                </div>
+
+                <div class="field">
+                  <label>Mod archive <span class="req">*</span></label>
+                  <label class="dropzone" data-dropzone>
+                    <input type="file" accept=".zip,.7z,.rar,.tar.gz" data-file-input>
+                    <span class="dropzone__icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+                    </span>
+                    <strong>Upload the .zip archive</strong>
+                    <span>or <b>browse files</b> — ZIP, 7z, RAR · max 8 GB</span>
+                    <span class="js-file-name" style="color:var(--violet-soft);font-size:.68rem"></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-section">
+                <div class="form-section__title"><span>3</span> Publishing</div>
+
+                <div class="field-row">
+                  <div class="field">
+                    <label for="modVisibility">Visibility</label>
+                    <select id="modVisibility" name="visibility">
+                      <option value="public">Public — listed in the marketplace</option>
+                      <option value="unlisted">Unlisted — link only</option>
+                      <option value="draft">Draft — save for later</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="modDonations">Donations</label>
+                    <select id="modDonations" name="donations">
+                      <option value="enabled">Enabled — keep 90%</option>
+                      <option value="disabled">Disabled</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-top:4px">
+                  <label class="check-field" style="display:flex;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:.74rem;color:var(--muted);line-height:1.6">
+                    <input type="checkbox" required style="width:16px;height:16px;margin-top:2px;accent-color:#8b5cf6;flex:none">
+                    <span>I confirm this mod is my original work, contains no malware, and complies with the MODVERSE <a href="#" data-demo-toast data-message="Guidelines are part of the full product." style="color:var(--violet-soft)">creator guidelines</a> and the game's modding policy.</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <p>By submitting, your mod enters a 24-hour automated + human review. You can edit it anytime after approval.</p>
+                <button type="submit" class="btn btn--primary btn--lg" id="submitMod">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+                  Submit for review
+                </button>
+              </div>
+            </form>
+
+            <div class="upload-success" id="uploadSuccess">
+              <div class="upload-success__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>
+              </div>
+              <h2>Your mod is in review</h2>
+              <p id="successCopy">We'll email you within 24 hours. In the meantime, you can polish your description or upload screenshots from the creator studio.</p>
+              <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+                <a class="btn btn--primary" href="explore.html">Browse the marketplace</a>
+                <button class="btn btn--ghost" id="uploadAnother">Upload another mod</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="upload-aside">
+            <div class="panel">
+              <div class="aside-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5 20 6v6c0 5-3.4 8.3-8 9.5C7.4 20.3 4 17 4 12V6l8-3.5Z"/><path d="m9 12 2 2 4-4"/></svg>
+                Before you publish
+              </div>
+              <ul class="check-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Original work or a licensed adaptation</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Tested on a clean game install</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Clear installation instructions</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>At least one high-quality screenshot</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>No malware, no stolen assets</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Correct game version declared</li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <div class="aside-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5L3 8Z"/></svg>
+                Creator payouts
+              </div>
+              <div style="display:flex;align-items:flex-end;gap:8px;margin:6px 0 8px">
+                <strong style="font-family:var(--font-display);font-size:2rem;letter-spacing:-.05em;background:var(--grad-soft);-webkit-background-clip:text;background-clip:text;color:transparent">90%</strong>
+                <span style="font-size:.72rem;color:var(--muted-2);padding-bottom:6px">of every donation</span>
+              </div>
+              <p style="font-size:.74rem;color:var(--muted);line-height:1.65">Creators earned $412,800 on MODVERSE this month. Payouts run every Friday via Stripe, PayPal or bank transfer.</p>
+            </div>
+
+            <div class="panel">
+              <div class="aside-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+                Need a hand?
+              </div>
+              <p style="font-size:.74rem;color:var(--muted);line-height:1.65">Join 12,800 creators in the MODVERSE Discord. Our moderation team answers upload questions in under an hour.</p>
+              <a class="btn btn--ghost btn--sm btn--block" style="margin-top:14px" href="#" data-demo-toast data-message="Discord invite is disabled in this demo build.">Open creator Discord</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark"><span>M</span></span>
+            <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+          </a>
+          <p>The international marketplace for game modifications. Built by players, for players — and the worlds they refuse to leave.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16.9 16.9 0 0 0 15.1 4l-.3.6a12.6 12.6 0 0 1 3.7 1.4 12.5 12.5 0 0 0-10.9 0A12.6 12.6 0 0 1 11.2 4l-.3-.6a16.9 16.9 0 0 0-4.2 1.3C4.1 8.6 3.4 11.8 3.7 15a17 17 0 0 0 5.1 2.6l.7-1.1a10 10 0 0 1-1.8-.9l.4-.3a12 12 0 0 0 10 0l.4.3c-.6.4-1.2.7-1.8.9l.7 1.1A17 17 0 0 0 23 15c.3-3.2-.4-6.4-3.7-9.7ZM9.5 13.3c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Zm5 0c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Z"/></svg></a>
+            <a href="#" aria-label="X" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg></a>
+            <a href="#" aria-label="YouTube" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3.2 3.2 0 0 0-2.2-2.3C19 4.4 12 4.4 12 4.4s-7 0-8.8.5A3.2 3.2 0 0 0 1 7.2 34 34 0 0 0 .5 12 34 34 0 0 0 1 16.8a3.2 3.2 0 0 0 2.2 2.3c1.8.5 8.8.5 8.8.5s7 0 8.8-.5a3.2 3.2 0 0 0 2.2-2.3A34 34 0 0 0 23.5 12 34 34 0 0 0 23 7.2ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+            <a href="#" aria-label="Twitch" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.3 2 2.5 6.3V20h5v3h3l3-3h4.5L23 15V2H4.3Zm16.4 12-3.5 3.5h-5L9 20.7V17H4.8V4h15.9v10ZM15 7h2v6h-2V7Zm-5.5 0h2v6h-2V7Z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="explore.html">Explore mods</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="explore.html?sort=newest">New releases</a>
+          <a href="index.html#premium">Premium</a>
+          <a href="upload.html">Upload a mod</a>
+        </div>
+        <div class="footer-col">
+          <h4>Creators</h4>
+          <a href="upload.html">Creator studio</a>
+          <a href="upload.html">Upload guidelines</a>
+          <a href="index.html#creators">Leaderboard</a>
+          <a href="#" data-demo-toast data-message="Payout dashboard is part of the full product.">Payouts</a>
+          <a href="#" data-demo-toast data-message="Creator docs are part of the full product.">Documentation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#" data-demo-toast data-message="About page is not part of this demo.">About MODVERSE</a>
+          <a href="#" data-demo-toast data-message="Careers page is not part of this demo.">Careers</a>
+          <a href="#" data-demo-toast data-message="Press kit is not part of this demo.">Press kit</a>
+          <a href="#" data-demo-toast data-message="Contact form is not part of this demo.">Contact</a>
+        </div>
+        <div class="footer-news">
+          <h4>Weekly drop</h4>
+          <p>One email every Friday. The five mods worth reinstalling your game for.</p>
+          <form class="news-form" data-newsletter>
+            <input type="email" placeholder="you@example.com" aria-label="Email address" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </form>
+          <p style="margin-top:10px;font-size:.64rem">No spam. Unsubscribe in one click.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MODVERSE. College demo project — not affiliated with any game publisher.</span>
+        <div class="footer-bottom__links">
+          <a href="#" data-demo-toast data-message="Terms are part of the full product.">Terms</a>
+          <a href="#" data-demo-toast data-message="Privacy policy is part of the full product.">Privacy</a>
+          <a href="#" data-demo-toast data-message="DMCA page is part of the full product.">DMCA</a>
+          <a href="#" data-demo-toast data-message="Status page is part of the full product.">Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-mega" aria-hidden="true">MODVERSE</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODVERSE — Your Game. Your Rules.</title>
+  <meta name="description" content="MODVERSE is the international marketplace for game mods. Discover, publish and download hand-crafted modifications for 640+ games.">
+  <meta name="theme-color" content="#07070b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/overlays.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MODVERSE home">
+        <span class="logo-mark"><span>M</span></span>
+        <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="explore.html">Explore</a>
+        <a class="nav-link" href="#categories">Categories</a>
+        <a class="nav-link" href="#creators">Creators</a>
+        <a class="nav-link" href="#premium">Premium</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-trigger" data-search-open aria-label="Search mods">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Search mods</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn search-icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="btn btn--ghost btn--sm signin-btn" data-demo-toast data-message="Demo mode: accounts are disabled in this showcase build.">Sign in</button>
+        <a class="btn btn--primary btn--sm" href="upload.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span class="btn-label">Upload mod</span>
+        </a>
+        <button class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav container" aria-label="Mobile">
+      <a href="explore.html" data-nav>Explore mods <span>→</span></a>
+      <a href="#categories">Categories <span>→</span></a>
+      <a href="#creators">Creators <span>→</span></a>
+      <a href="#premium">Premium <span>→</span></a>
+      <a href="upload.html">Upload a mod <span>→</span></a>
+      <a class="btn btn--primary" href="explore.html">Start exploring</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================== HERO ============================== -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-orb hero-orb--violet"></span>
+        <span class="hero-orb hero-orb--blue"></span>
+        <span class="hero-orb hero-orb--cyan"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="hero-badge">
+            <span class="spark">✦</span>
+            <span class="hero-badge__text">The modding universe, unified</span>
+            <span class="dot"></span>
+            <strong>2,481</strong>
+            <span class="hero-badge__drops">drops this week</span>
+          </span>
+
+          <h1 class="hero-title">
+            <span class="line line--one">Your game.</span>
+            <span class="line line--two">Your rules.</span>
+          </h1>
+
+          <p class="hero-sub">
+            Discover, publish and download <strong>hand-crafted mods</strong> for 640+ games.
+            One library. Every platform. Zero limits on what your game can become.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg btn--glow" href="explore.html">
+              Explore mods
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="upload.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+              Upload mod
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar" style="--a1:#a855f7;--a2:#4f46e5">NF</span>
+              <span class="avatar" style="--a1:#22d3ee;--a2:#2563eb">KD</span>
+              <span class="avatar" style="--a1:#f472b6;--a2:#8b5cf6">LX</span>
+              <span class="avatar" style="--a1:#f59e0b;--a2:#ec4899">DR</span>
+              <span class="avatar" style="--a1:#4ade80;--a2:#06b6d4">PW</span>
+            </div>
+            <div class="proof-block">
+              <strong>12,800+ creators</strong>
+              <span>shipping mods every day</span>
+            </div>
+            <span class="proof-sep" aria-hidden="true"></span>
+            <div class="proof-rating">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <div>
+                <strong style="font-family:var(--font-display);font-size:.9rem">4.9 / 5</strong>
+                <span style="display:block;font-size:.68rem;color:var(--muted-2)">from 240K reviews</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-deck>
+          <div class="deck-halo" aria-hidden="true"></div>
+          <div class="deck-ring" aria-hidden="true"></div>
+
+          <div class="hero-deck">
+            <article class="deck-card deck-card--back" aria-hidden="true">
+              <div class="art" style="--c1:#fbbf24;--c2:#92400e;--c3:#7c2d12">
+                <div class="art-rays"></div><div class="art-grid"></div>
+                <div class="art-emblem"><span>✦</span></div><div class="art-noise"></div>
+              </div>
+              <div class="deck-card__bar">
+                <div><div class="deck-card__title">Ashen Realms</div><div class="deck-card__meta">Elden Ring · RPG</div></div>
+                <span class="deck-card__tag">4.9 ★</span>
+              </div>
+            </article>
+
+            <article class="deck-card deck-card--mid" aria-hidden="true">
+              <div class="art" style="--c1:#fb7185;--c2:#7c3aed;--c3:#22d3ee">
+                <div class="art-rays"></div><div class="art-grid"></div>
+                <div class="art-emblem"><span>✷</span></div><div class="art-noise"></div>
+              </div>
+              <div class="deck-card__bar">
+                <div><div class="deck-card__title">Vice Reborn</div><div class="deck-card__meta">GTA V · Open World</div></div>
+                <span class="deck-card__tag">3.4M ⤓</span>
+              </div>
+            </article>
+
+            <article class="deck-card deck-card--front">
+              <div class="art art--wide" style="--c1:#f472b6;--c2:#7c3aed;--c3:#22d3ee">
+                <div class="art-rays"></div><div class="art-grid"></div>
+                <div class="art-emblem"><span>◈</span></div><div class="art-noise"></div>
+                <div class="art-game">Cyberpunk 2077</div>
+                <div class="art-badges"><span class="badge badge--violet">✦ Featured</span><span class="badge badge--push">v3.2.1</span></div>
+              </div>
+              <div class="deck-card__bar">
+                <div><div class="deck-card__title">Neon Drift Overhaul</div><div class="deck-card__meta">by Driftline · 4.8 GB</div></div>
+                <span class="deck-card__tag">1.2M ⤓</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="deck-chip deck-chip--downloads">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            <div><strong>94.2M</strong><span>downloads served</span></div>
+          </div>
+          <div class="deck-chip deck-chip--rating">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
+            <div><strong>4.9 / 5</strong><span>community score</span></div>
+          </div>
+          <div class="deck-chip deck-chip--live">
+            <span class="chip-dot"></span>
+            <div><strong>2,481 live</strong><span>mods updated this week</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="game-strip" aria-label="Supported games">
+          <div class="game-strip__track">
+            <div class="game-strip__group">
+              <span class="game-strip__item">Cyberpunk 2077</span>
+              <span class="game-strip__item">Elden Ring</span>
+              <span class="game-strip__item">Skyrim SE</span>
+              <span class="game-strip__item">GTA V</span>
+              <span class="game-strip__item">Minecraft</span>
+              <span class="game-strip__item">Baldur's Gate 3</span>
+              <span class="game-strip__item">Starfield</span>
+              <span class="game-strip__item">The Witcher 3</span>
+              <span class="game-strip__item">Fallout 4</span>
+              <span class="game-strip__item">Hogwarts Legacy</span>
+            </div>
+            <div class="game-strip__group" aria-hidden="true">
+              <span class="game-strip__item">Cyberpunk 2077</span>
+              <span class="game-strip__item">Elden Ring</span>
+              <span class="game-strip__item">Skyrim SE</span>
+              <span class="game-strip__item">GTA V</span>
+              <span class="game-strip__item">Minecraft</span>
+              <span class="game-strip__item">Baldur's Gate 3</span>
+              <span class="game-strip__item">Starfield</span>
+              <span class="game-strip__item">The Witcher 3</span>
+              <span class="game-strip__item">Fallout 4</span>
+              <span class="game-strip__item">Hogwarts Legacy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ POPULAR ============================ -->
+    <section class="section" id="mods">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="eyebrow eyebrow--live">Trending this week</span>
+            <h2 class="section-title">What everyone's <em>playing</em></h2>
+            <p class="section-sub">The most installed, highest-rated and freshest drops on MODVERSE — curated by 94 million downloads.</p>
+          </div>
+          <div class="tabs" data-reveal role="tablist" aria-label="Sort popular mods">
+            <button class="tab is-active" data-tab="trending" role="tab" aria-selected="true">Trending</button>
+            <button class="tab" data-tab="new" role="tab" aria-selected="false">New</button>
+            <button class="tab" data-tab="top" role="tab" aria-selected="false">Top rated</button>
+            <button class="tab" data-tab="free" role="tab" aria-selected="false">Free only</button>
+          </div>
+        </div>
+
+        <div id="spotlightRoot"></div>
+        <div class="mod-grid" id="popularGrid"></div>
+
+        <div class="stats-panel" data-reveal>
+          <div class="stat">
+            <span class="stat__glyph">❖</span>
+            <div class="stat__value" data-counter="28410" data-suffix="+">28,410+</div>
+            <div class="stat__label">Mods published</div>
+          </div>
+          <div class="stat">
+            <span class="stat__glyph">◈</span>
+            <div class="stat__value" data-counter="642">642</div>
+            <div class="stat__label">Games supported</div>
+          </div>
+          <div class="stat">
+            <span class="stat__glyph">✦</span>
+            <div class="stat__value" data-counter="12800" data-suffix="+">12,800+</div>
+            <div class="stat__label">Active creators</div>
+          </div>
+          <div class="stat">
+            <span class="stat__glyph">↓</span>
+            <div class="stat__value" data-counter="94.2" data-suffix="M" data-decimals="1">94.2M</div>
+            <div class="stat__label">Total downloads</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== CATEGORIES =========================== -->
+    <section class="section section--tight" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="eyebrow">Browse the multiverse</span>
+            <h2 class="section-title">Popular <em>categories</em></h2>
+            <p class="section-sub">From soulslike overhauls to cozy farming sims — every genre has its own universe of mods.</p>
+          </div>
+          <a class="link-arrow" href="explore.html" data-reveal>
+            All categories
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="cat-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============================ CREATORS ============================ -->
+    <section class="section section--tight" id="creators">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="eyebrow">Season 04 · Week 12</span>
+            <h2 class="section-title">Top creators <em>this week</em></h2>
+            <p class="section-sub">Ranked by downloads, community rating and how much new content they shipped in the last seven days.</p>
+          </div>
+          <span class="badge badge--premium" data-reveal style="height:30px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5L3 8Z"/></svg>
+            Leaderboard
+          </span>
+        </div>
+        <div class="author-grid" id="authorGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========================= NEW RELEASES ========================= -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="eyebrow">Fresh from the forge</span>
+            <h2 class="section-title">New <em>publications</em></h2>
+            <p class="section-sub">Verified releases from the last seven days. Every upload is scanned and checked by our moderation team.</p>
+          </div>
+          <a class="link-arrow" href="explore.html?sort=new" data-reveal>
+            View all new
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="split-layout">
+          <div class="release-panel" data-reveal id="releaseList"></div>
+
+          <aside class="pulse-panel" data-reveal style="--reveal-delay:120ms">
+            <div class="pulse-head">
+              <h3>Community pulse</h3>
+              <span class="live-pill">Live</span>
+            </div>
+            <div class="pulse-tags">
+              <a class="tag" href="explore.html?q=Vehicles">Vehicles <span>1.2K</span></a>
+              <a class="tag" href="explore.html?q=World">World <span>986</span></a>
+              <a class="tag" href="explore.html?q=ENB">ENB <span>742</span></a>
+              <a class="tag" href="explore.html?q=4K">4K <span>618</span></a>
+              <a class="tag" href="explore.html?q=Co-op">Co-op <span>504</span></a>
+              <a class="tag" href="explore.html?q=Shaders">Shaders <span>421</span></a>
+              <a class="tag" href="explore.html?q=Bosses">Bosses <span>388</span></a>
+            </div>
+            <ul class="ticker" id="tickerList"></ul>
+            <div class="pulse-foot">
+              <span>Active players right now</span>
+              <strong>18,402</strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PREMIUM ============================ -->
+    <section class="section section--tight" id="premium">
+      <div class="container">
+        <div class="premium" data-reveal>
+          <div>
+            <span class="eyebrow" style="margin-bottom:8px">MODVERSE Premium</span>
+            <h2 class="premium__title">Play beyond<br>the <em>vanilla</em> limits.</h2>
+            <p class="premium__sub">
+              Support the creators you love and unlock the full toolkit — early access drops, 4K texture packs,
+              cloud libraries and a profile that stands out in every comment thread.
+            </p>
+
+            <div class="premium__benefits">
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>Ad-free browsing &amp; downloads</div>
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>72-hour early access to drops</div>
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>Exclusive 4K texture packs</div>
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>Animated premium creator badge</div>
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>100 GB cloud mod library</div>
+              <div class="benefit"><span class="benefit__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span>Priority support, 24/7</div>
+            </div>
+          </div>
+
+          <div class="plan-card">
+            <div class="plan-card__head">
+              <span class="plan-card__name"><span class="crown">♛</span> Premium</span>
+              <span class="badge badge--gold">Save 30%</span>
+            </div>
+            <div class="plan-card__price"><strong>$6.99</strong><span>/ month</span></div>
+            <p class="plan-card__note">Billed annually at $83.88. Cancel anytime.</p>
+            <ul class="plan-card__list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Everything in Free</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Unlimited download queue</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>Premium creators fund</li>
+            </ul>
+            <button class="btn btn--primary btn--block" data-demo-toast data-message="This is a demo checkout — no payment is processed.">
+              Go Premium
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+            <p class="plan-card__foot">7-day free trial · No commitment</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CTA ============================== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <span class="eyebrow" style="justify-content:center;display:inline-flex">For creators, by creators</span>
+          <h2>Build the next <span class="grad-text">universe</span>.</h2>
+          <p>Publish your first mod in minutes. Keep 90% of every donation, reach a global audience and get paid for the worlds you build.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary btn--lg" href="upload.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+              Start publishing
+            </a>
+            <a class="btn btn--ghost btn--lg" href="explore.html">Browse the marketplace</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark"><span>M</span></span>
+            <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+          </a>
+          <p>The international marketplace for game modifications. Built by players, for players — and the worlds they refuse to leave.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16.9 16.9 0 0 0 15.1 4l-.3.6a12.6 12.6 0 0 1 3.7 1.4 12.5 12.5 0 0 0-10.9 0A12.6 12.6 0 0 1 11.2 4l-.3-.6a16.9 16.9 0 0 0-4.2 1.3C4.1 8.6 3.4 11.8 3.7 15a17 17 0 0 0 5.1 2.6l.7-1.1a10 10 0 0 1-1.8-.9l.4-.3a12 12 0 0 0 10 0l.4.3c-.6.4-1.2.7-1.8.9l.7 1.1A17 17 0 0 0 23 15c.3-3.2-.4-6.4-3.7-9.7ZM9.5 13.3c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Zm5 0c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Z"/></svg></a>
+            <a href="#" aria-label="X" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg></a>
+            <a href="#" aria-label="YouTube" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3.2 3.2 0 0 0-2.2-2.3C19 4.4 12 4.4 12 4.4s-7 0-8.8.5A3.2 3.2 0 0 0 1 7.2 34 34 0 0 0 .5 12 34 34 0 0 0 1 16.8a3.2 3.2 0 0 0 2.2 2.3c1.8.5 8.8.5 8.8.5s7 0 8.8-.5a3.2 3.2 0 0 0 2.2-2.3A34 34 0 0 0 23.5 12 34 34 0 0 0 23 7.2ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+            <a href="#" aria-label="Twitch" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.3 2 2.5 6.3V20h5v3h3l3-3h4.5L23 15V2H4.3Zm16.4 12-3.5 3.5h-5L9 20.7V17H4.8V4h15.9v10ZM15 7h2v6h-2V7Zm-5.5 0h2v6h-2V7Z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="explore.html">Explore mods</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="explore.html?sort=new">New releases</a>
+          <a href="index.html#premium">Premium</a>
+          <a href="upload.html">Upload a mod</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Creators</h4>
+          <a href="upload.html">Creator studio</a>
+          <a href="upload.html">Upload guidelines</a>
+          <a href="index.html#creators">Leaderboard</a>
+          <a href="#" data-demo-toast data-message="Payout dashboard is part of the full product.">Payouts</a>
+          <a href="#" data-demo-toast data-message="Creator docs are part of the full product.">Documentation</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#" data-demo-toast data-message="About page is not part of this demo.">About MODVERSE</a>
+          <a href="#" data-demo-toast data-message="Careers page is not part of this demo.">Careers</a>
+          <a href="#" data-demo-toast data-message="Press kit is not part of this demo.">Press kit</a>
+          <a href="#" data-demo-toast data-message="Contact form is not part of this demo.">Contact</a>
+        </div>
+
+        <div class="footer-news">
+          <h4>Weekly drop</h4>
+          <p>One email every Friday. The five mods worth reinstalling your game for.</p>
+          <form class="news-form" data-newsletter>
+            <input type="email" placeholder="you@example.com" aria-label="Email address" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </form>
+          <p style="margin-top:10px;font-size:.64rem">No spam. Unsubscribe in one click.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MODVERSE. College demo project — not affiliated with any game publisher.</span>
+        <div class="footer-bottom__links">
+          <a href="#" data-demo-toast data-message="Terms are part of the full product.">Terms</a>
+          <a href="#" data-demo-toast data-message="Privacy policy is part of the full product.">Privacy</a>
+          <a href="#" data-demo-toast data-message="DMCA page is part of the full product.">DMCA</a>
+          <a href="#" data-demo-toast data-message="Status page is part of the full product.">Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-mega" aria-hidden="true">MODVERSE</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
