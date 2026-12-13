@@ -70,6 +70,7 @@ const MV = (() => {
 
   function modCard(m, index = 0) {
     const a = getAuthor(m.authorId);
+    const type = getType(m.type) || MOD_TYPES[0];
     return `<article class="mod-card" data-reveal style="--reveal-delay:${(index % 6) * 55}ms">
       ${artBlock(m.colors, m.glyph, m.game, `
         <div class="art-badges">
@@ -80,6 +81,12 @@ const MV = (() => {
       `)}
       <div class="mod-card__body">
         <h3 class="mod-card__title"><a href="mod.html?id=${m.id}">${m.title}</a></h3>
+        <div class="mod-card__meta">
+          <span class="mod-card__type">${type.glyph} ${type.name}</span>
+          <span class="mod-card__sep">·</span>
+          <span>${m.size}</span>
+          <span class="mod-card__price ${m.premium ? "is-premium" : ""}">${m.premium ? I.crown + " Premium" : "Free"}</span>
+        </div>
         <div class="mod-card__foot">
           <div class="mod-card__author">${avatar(a, "avatar--sm")}<span>${a.name}</span></div>
           <div class="mod-card__stats">
@@ -89,6 +96,22 @@ const MV = (() => {
         </div>
       </div>
     </article>`;
+  }
+
+  function gameCard(g, index = 0) {
+    return `<a class="game-card" href="game.html?id=${g.id}" data-reveal style="--reveal-delay:${(index % 8) * 40}ms">
+      <div class="game-card__cover">
+        ${artBlock(g.colors, g.glyph, "", `
+          <span class="game-card__count">${g.modCount} mods</span>
+          <span class="game-card__year">${g.year}</span>
+        `)}
+      </div>
+      <div class="game-card__body">
+        <h3 class="game-card__name">${g.name}</h3>
+        <p class="game-card__meta">${g.genres} · ${g.dev}</p>
+        <span class="game-card__cta">Browse mods ${I.arrowRight}</span>
+      </div>
+    </a>`;
   }
 
   function spotlight(m) {
@@ -243,29 +266,48 @@ const MV = (() => {
     let list = MODS;
     if (query) {
       list = MODS.filter((m) =>
-        (m.title + " " + m.game + " " + m.tags.join(" ") + " " + getAuthor(m.authorId).name).toLowerCase().includes(query)
+        (m.title + " " + m.game + " " + (m.gameId ? (getGame(m.gameId)?.alias || "") : "") + " " + m.tags.join(" ") + " " + getAuthor(m.authorId).name).toLowerCase().includes(query)
       );
     } else {
       list = [...MODS].sort((a, b) => b.downloads - a.downloads).slice(0, 5);
     }
 
-    if (!list.length) {
-      body.innerHTML = `<div class="search-empty">No mods matched “${q}”.<br>Try a game name like <strong>Skyrim</strong> or <strong>Cyberpunk</strong>.</div>`;
+    const gameHits = query
+      ? GAMES.filter((g) => (g.name + " " + g.dev + " " + g.genres + " " + (g.alias || "")).toLowerCase().includes(query)).slice(0, 3)
+      : [];
+
+    if (!list.length && !gameHits.length) {
+      body.innerHTML = `<div class="search-empty">No results for “${q}”.<br>Try a game like <strong>Skyrim</strong>, <strong>GTA</strong> or <strong>Minecraft</strong>.</div>`;
       return;
     }
 
     body.innerHTML = `
-      <div class="search-label">${query ? `${list.length} result${list.length > 1 ? "s" : ""}` : "Most downloaded right now"}</div>
-      ${list.slice(0, 8).map((m) => `
-        <a class="search-result" href="mod.html?id=${m.id}">
-          ${artBlock(m.colors, m.glyph, "")}
-          <div class="search-result__main">
-            <div class="search-result__title">${m.title}</div>
-            <div class="search-result__meta">${m.game} · ${fmtNum(m.downloads)} downloads · v${m.version}</div>
-          </div>
-          <span class="search-result__go">Open ${I.chevronRight}</span>
-        </a>
-      `).join("")}
+      ${gameHits.length ? `
+        <div class="search-label">Games</div>
+        ${gameHits.map((g) => `
+          <a class="search-result" href="game.html?id=${g.id}">
+            ${artBlock(g.colors, g.glyph, "")}
+            <div class="search-result__main">
+              <div class="search-result__title">${g.name}</div>
+              <div class="search-result__meta">${g.modCount} mods · ${g.genres}</div>
+            </div>
+            <span class="search-result__go">Browse ${I.chevronRight}</span>
+          </a>
+        `).join("")}
+      ` : ""}
+      ${list.length ? `
+        <div class="search-label">${query ? `${list.length} mod result${list.length > 1 ? "s" : ""}` : "Most downloaded right now"}</div>
+        ${list.slice(0, 8).map((m) => `
+          <a class="search-result" href="mod.html?id=${m.id}">
+            ${artBlock(m.colors, m.glyph, "")}
+            <div class="search-result__main">
+              <div class="search-result__title">${m.title}</div>
+              <div class="search-result__meta">${m.game} · ${fmtNum(m.downloads)} downloads · v${m.version}</div>
+            </div>
+            <span class="search-result__go">Open ${I.chevronRight}</span>
+          </a>
+        `).join("")}
+      ` : ""}
     `;
   }
 
@@ -284,7 +326,7 @@ const MV = (() => {
         <span class="modal-head__icon">${I.download}</span>
         <div>
           <h3>Download ${m.title}</h3>
-          <p>Free · Verified safe · ${fmtFull(m.downloads)} downloads</p>
+          <p>${m.premium ? "Premium · included with your plan" : "Free"} · Verified safe · ${fmtFull(m.downloads)} downloads</p>
         </div>
       </div>
       <div class="modal-cover">
@@ -364,7 +406,8 @@ const MV = (() => {
     const path = window.location.pathname.split("/").pop() || "index.html";
     $$(".nav-link, .mobile-nav a[data-nav]").forEach((link) => {
       const href = link.getAttribute("href") || "";
-      if (href === path || (path === "mod.html" && href === "explore.html")) link.classList.add("is-active");
+      const subPage = (path === "game.html" && href === "games.html") || (path === "mod.html" && href === "explore.html");
+      if (href === path || subPage) link.classList.add("is-active");
     });
   }
 
@@ -556,7 +599,7 @@ const MV = (() => {
 
   return {
     $, $$, I,
-    artBlock, avatar, modCard, spotlight, categoryCard, authorCard, releaseRow, tickerItem,
+    artBlock, avatar, modCard, gameCard, spotlight, categoryCard, authorCard, releaseRow, tickerItem,
     openSearch, closeSearch, openDownload, closeModal, toast,
     initGlobal, initReveal, initCounters
   };

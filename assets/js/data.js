@@ -594,8 +594,6 @@ const TICKER = [
 
 /* ------------------------- helpers ------------------------- */
 
-const GAME_NAMES = [...new Set(MODS.map((m) => m.game))];
-
 function getMod(id) {
   return MODS.find((m) => m.id === id);
 }

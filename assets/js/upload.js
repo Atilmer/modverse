@@ -20,6 +20,14 @@
 
   $("#gameList").innerHTML = GAME_NAMES.map((g) => `<option value="${g}"></option>`).join("");
 
+  const typeSelect = $("#modType");
+  MOD_TYPES.forEach((t) => {
+    const opt = document.createElement("option");
+    opt.value = t.id;
+    opt.textContent = `${t.glyph} ${t.name}`;
+    typeSelect.appendChild(opt);
+  });
+
   /* dropzones */
   $$("[data-dropzone]").forEach((zone) => {
     const input = $("[data-file-input]", zone);

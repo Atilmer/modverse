@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game library — MODVERSE</title>
+  <meta name="description" content="Browse the full mod library for every game on MODVERSE. Filter by type, rating and release date.">
+  <meta name="theme-color" content="#07070b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/overlays.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MODVERSE home">
+        <span class="logo-mark"><span>M</span></span>
+        <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="explore.html">Explore</a>
+        <a class="nav-link is-active" href="games.html">Games</a>
+        <a class="nav-link" href="index.html#categories">Categories</a>
+        <a class="nav-link" href="index.html#creators">Creators</a>
+        <a class="nav-link" href="index.html#premium">Premium</a>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger" data-search-open aria-label="Search mods">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Search mods</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn search-icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="btn btn--ghost btn--sm signin-btn" data-demo-toast data-message="Demo mode: accounts are disabled in this showcase build.">Sign in</button>
+        <a class="btn btn--primary btn--sm" href="upload.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span class="btn-label">Upload mod</span>
+        </a>
+        <button class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav container" aria-label="Mobile">
+      <a href="explore.html" data-nav>Explore mods <span>→</span></a>
+      <a href="games.html" data-nav>Games <span>→</span></a>
+      <a href="index.html#categories">Categories <span>→</span></a>
+      <a href="index.html#creators">Creators <span>→</span></a>
+      <a href="index.html#premium">Premium <span>→</span></a>
+      <a href="upload.html">Upload a mod <span>→</span></a>
+      <a class="btn btn--primary" href="explore.html">Start exploring</a>
+    </nav>
+  </header>
+
+  <main id="gamePage"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark"><span>M</span></span>
+            <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+          </a>
+          <p>The international marketplace for game modifications. Built by players, for players — and the worlds they refuse to leave.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16.9 16.9 0 0 0 15.1 4l-.3.6a12.6 12.6 0 0 1 3.7 1.4 12.5 12.5 0 0 0-10.9 0A12.6 12.6 0 0 1 11.2 4l-.3-.6a16.9 16.9 0 0 0-4.2 1.3C4.1 8.6 3.4 11.8 3.7 15a17 17 0 0 0 5.1 2.6l.7-1.1a10 10 0 0 1-1.8-.9l.4-.3a12 12 0 0 0 10 0l.4.3c-.6.4-1.2.7-1.8.9l.7 1.1A17 17 0 0 0 23 15c.3-3.2-.4-6.4-3.7-9.7ZM9.5 13.3c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Zm5 0c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Z"/></svg></a>
+            <a href="#" aria-label="X" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg></a>
+            <a href="#" aria-label="YouTube" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3.2 3.2 0 0 0-2.2-2.3C19 4.4 12 4.4 12 4.4s-7 0-8.8.5A3.2 3.2 0 0 0 1 7.2 34 34 0 0 0 .5 12 34 34 0 0 0 1 16.8a3.2 3.2 0 0 0 2.2 2.3c1.8.5 8.8.5 8.8.5s7 0 8.8-.5a3.2 3.2 0 0 0 2.2-2.3A34 34 0 0 0 23.5 12 34 34 0 0 0 23 7.2ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+            <a href="#" aria-label="Twitch" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.3 2 2.5 6.3V20h5v3h3l3-3h4.5L23 15V2H4.3Zm16.4 12-3.5 3.5h-5L9 20.7V17H4.8V4h15.9v10ZM15 7h2v6h-2V7Zm-5.5 0h2v6h-2V7Z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="explore.html">Explore mods</a>
+          <a href="games.html">Games</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="explore.html?sort=newest">New releases</a>
+          <a href="index.html#premium">Premium</a>
+          <a href="upload.html">Upload a mod</a>
+        </div>
+        <div class="footer-col">
+          <h4>Creators</h4>
+          <a href="upload.html">Creator studio</a>
+          <a href="upload.html">Upload guidelines</a>
+          <a href="index.html#creators">Leaderboard</a>
+          <a href="#" data-demo-toast data-message="Payout dashboard is part of the full product.">Payouts</a>
+          <a href="#" data-demo-toast data-message="Creator docs are part of the full product.">Documentation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#" data-demo-toast data-message="About page is not part of this demo.">About MODVERSE</a>
+          <a href="#" data-demo-toast data-message="Careers page is not part of this demo.">Careers</a>
+          <a href="#" data-demo-toast data-message="Press kit is not part of this demo.">Press kit</a>
+          <a href="#" data-demo-toast data-message="Contact form is not part of this demo.">Contact</a>
+        </div>
+        <div class="footer-news">
+          <h4>Weekly drop</h4>
+          <p>One email every Friday. The five mods worth reinstalling your game for.</p>
+          <form class="news-form" data-newsletter>
+            <input type="email" placeholder="you@example.com" aria-label="Email address" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </form>
+          <p style="margin-top:10px;font-size:.64rem">No spam. Unsubscribe in one click.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 MODVERSE. College demo project — not affiliated with any game publisher.</span>
+        <div class="footer-bottom__links">
+          <a href="#" data-demo-toast data-message="Terms are part of the full product.">Terms</a>
+          <a href="#" data-demo-toast data-message="Privacy policy is part of the full product.">Privacy</a>
+          <a href="#" data-demo-toast data-message="DMCA page is part of the full product.">DMCA</a>
+          <a href="#" data-demo-toast data-message="Status page is part of the full product.">Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-mega" aria-hidden="true">MODVERSE</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/games-data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/game.js"></script>
+</body>
+</html>

@@ -27,6 +27,7 @@
 
       <nav class="main-nav" aria-label="Primary">
         <a class="nav-link" href="explore.html">Explore</a>
+        <a class="nav-link" href="games.html">Games</a>
         <a class="nav-link" href="#categories">Categories</a>
         <a class="nav-link" href="#creators">Creators</a>
         <a class="nav-link" href="#premium">Premium</a>
@@ -54,6 +55,7 @@
 
     <nav class="mobile-nav container" aria-label="Mobile">
       <a href="explore.html" data-nav>Explore mods <span>→</span></a>
+      <a href="games.html" data-nav>Games <span>→</span></a>
       <a href="#categories">Categories <span>→</span></a>
       <a href="#creators">Creators <span>→</span></a>
       <a href="#premium">Premium <span>→</span></a>
@@ -276,6 +278,24 @@
       </div>
     </section>
 
+    <!-- ============================== GAMES ============================== -->
+    <section class="section section--tight" id="games">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="eyebrow">35 game libraries</span>
+            <h2 class="section-title">Pick a world, <em>break it</em></h2>
+            <p class="section-sub">Every library is curated by players who know the game inside out — from Los Santos to the Ashlands.</p>
+          </div>
+          <a class="link-arrow" href="games.html" data-reveal>
+            All 35 games
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="game-grid" id="homeGameGrid"></div>
+      </div>
+    </section>
+
     <!-- ============================ CREATORS ============================ -->
     <section class="section section--tight" id="creators">
       <div class="container">
@@ -420,6 +440,7 @@
         <div class="footer-col">
           <h4>Platform</h4>
           <a href="explore.html">Explore mods</a>
+          <a href="games.html">Games</a>
           <a href="index.html#categories">Categories</a>
           <a href="explore.html?sort=new">New releases</a>
           <a href="index.html#premium">Premium</a>
@@ -470,6 +491,7 @@
   </footer>
 
   <script src="assets/js/data.js"></script>
+  <script src="assets/js/games-data.js"></script>
   <script src="assets/js/ui.js"></script>
   <script src="assets/js/home.js"></script>
 </body>

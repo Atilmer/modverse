@@ -14,6 +14,8 @@
   .spotlight { grid-template-columns: 1.05fr 0.95fr; }
   .spotlight__body { padding: 32px 30px 32px 26px; }
   .premium { gap: 32px; padding: 42px; }
+  .game-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .game-hero__grid { gap: 30px; }
 }
 
 @media (max-width: 1024px) {
@@ -35,6 +37,9 @@
 
   .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .author-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-hero__grid { grid-template-columns: 1fr; gap: 28px; }
+  .game-cover { max-width: 680px; }
+  .game-info { max-width: 760px; }
 
   .spotlight { grid-template-columns: 1fr; }
   .spotlight__art { min-height: 320px; }
@@ -69,6 +74,7 @@
   .section-head .tabs { align-self: stretch; overflow-x: auto; }
   .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .cat-card { min-height: 168px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: span 2; }
@@ -114,6 +120,15 @@
   .game-strip__item { padding: 14px 18px; font-size: 0.66rem; }
 
   .mod-grid { grid-template-columns: 1fr; gap: 16px; }
+  .game-grid { grid-template-columns: 1fr; gap: 14px; }
+  .game-hero__grid { gap: 22px; }
+  .game-title { font-size: 2.1rem; }
+  .game-tagline { font-size: 0.86rem; margin-top: 12px; }
+  .game-stats { grid-template-columns: 1fr 1fr; gap: 14px 18px; margin-top: 20px; }
+  .game-stats strong { font-size: 1.1rem; }
+  .game-facts { gap: 10px 20px; }
+  .games-cta { padding: 22px 18px; margin-top: 32px; }
+  .games-cta h3 { font-size: 1.15rem; }
   .explore-grid { grid-template-columns: 1fr; }
   .author-grid { grid-template-columns: 1fr; }
   .cat-grid { gap: 12px; }

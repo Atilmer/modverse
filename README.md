@@ -8,8 +8,10 @@ A premium, fully static demo marketplace for game modifications. Built for a col
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Landing page — hero, trending mods, stats, categories, creators, new releases, premium |
-| `explore.html` | Catalogue with live search, category filters and sorting |
+| `index.html` | Landing page — hero, trending mods, stats, game libraries, categories, creators, new releases, premium |
+| `explore.html` | Full catalogue with live search, genre + mod-type filters and sorting |
+| `games.html` | Game catalogue — 35 game libraries with search and sorting |
+| `game.html?id=…` | Game library page — cover, stats, type filters and that game's mods |
 | `mod.html?id=…` | Mod detail page with gallery, tabs (overview, changelog, reviews, files) |
 | `upload.html` | Creator studio upload form with validation and success state |
 | `404.html` | Custom GitHub Pages not-found page |
@@ -17,10 +19,14 @@ A premium, fully static demo marketplace for game modifications. Built for a col
 ## Features
 
 - Dark, editorial gaming aesthetic — electric violet, indigo and cyan accents
-- Procedural mod artwork generated with CSS (no external images, nothing can break)
+- 35 game libraries and 238 demo mods, all generated deterministically
+- Every mod ships with a cover, description, author, publish date, downloads, rating, type, version, file size and free/premium status
+- 11 mod types — Graphics, Vehicles, Weapons, Maps, Skins, Characters, Interfaces, Sounds, Animations, Gameplay and Game Modes
+- Live search, genre and mod-type filters, sorting and shareable URL state
+- Procedural mod and game artwork generated with CSS (no external images, nothing can break)
 - Animated hero deck with mouse parallax, marquee, glow cards and scroll reveals
-- Command-palette search (`Ctrl / Cmd + K`)
-- Download modal with simulated progress, toasts, follows, copy-to-clipboard
+- Command-palette search (`Ctrl / Cmd + K`) across mods and games
+- Download modal with simulated progress, premium-aware copy, toasts, follows, copy-to-clipboard
 - Count-up platform statistics
 - Fully responsive: desktop, tablet and mobile (including slide-down mobile nav)
 - Accessible focus states, reduced-motion support, semantic markup
@@ -32,7 +38,7 @@ Plain HTML + CSS + vanilla JavaScript. No frameworks, no bundler, no dependencie
 ```
 assets/
   css/   base · sections · overlays · pages · responsive
-  js/    data · ui · home · explore · mod · upload
+  js/    data · games-data · ui · home · games · game · explore · mod · upload
   img/   favicon
 ```
 

@@ -30,6 +30,8 @@
 
   const a = getAuthor(m.authorId);
   const cat = getCategory(m.category);
+  const type = getType(m.type) || MOD_TYPES[0];
+  const game = m.gameId ? getGame(m.gameId) : getGameByName(m.game);
   const shareURL = window.location.origin + window.location.pathname + "?id=" + m.id;
 
   document.title = `${m.title} — ${m.game} mod · MODVERSE`;
@@ -64,6 +66,8 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
           <a href="explore.html">Explore</a>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+          ${game ? `<a href="game.html?id=${game.id}">${game.name}</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>` : ""}
           <a href="explore.html?category=${cat.id}">${cat.name}</a>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
           <span>${m.title}</span>
@@ -111,7 +115,7 @@
               <span class="eyebrow">Same universe</span>
               <h2 class="section-title" style="font-size:clamp(1.6rem,2.8vw,2.3rem)">More like <em>this</em></h2>
             </div>
-            <a class="link-arrow" href="explore.html?category=${cat.id}">View category ${I.arrowRight}</a>
+            <a class="link-arrow" href="${game ? `game.html?id=${game.id}` : `explore.html?category=${cat.id}`}">${game ? `All ${game.name} mods` : "View category"} ${I.arrowRight}</a>
           </div>
           <div class="mod-grid" id="relatedGrid"></div>
         </div>
@@ -146,12 +150,13 @@
   $("#detailInfo").innerHTML = `
     <div class="detail-info__badges">
       ${m.featured ? `<span class="badge badge--violet">✦ Featured</span>` : ""}
-      <span class="badge badge--cyan">Free</span>
+      ${m.premium ? `<span class="badge badge--premium">${I.crown} Premium</span>` : `<span class="badge badge--cyan">Free</span>`}
+      <span class="badge">${type.glyph} ${type.name}</span>
       <span class="badge">${cat.name}</span>
       <span class="badge" style="color:#a7f3d0;border-color:rgba(52,211,153,.3);background:rgba(52,211,153,.08)">${I.shield} Virus scanned</span>
     </div>
 
-    <div class="detail-game">${m.game}</div>
+    <div class="detail-game">${game ? `<a href="game.html?id=${game.id}" style="color:inherit">${m.game}</a>` : m.game} <span>· ${type.name}</span></div>
     <h1 class="detail-title">${m.title}</h1>
     <p class="detail-desc">${m.blurb}</p>
 
@@ -171,7 +176,7 @@
     </div>
 
     <div class="detail-actions">
-      <button class="btn btn--primary btn--lg" data-download="${m.id}">${I.download} Download · ${m.size}</button>
+      <button class="btn btn--primary btn--lg" data-download="${m.id}">${I.download} ${m.premium ? "Premium download" : "Download"} · ${m.size}</button>
       <button class="btn btn--ghost btn--lg" data-collect="${m.id}">${I.heart} Save</button>
       <button class="icon-btn" style="width:54px;height:54px" data-copy="${shareURL}" aria-label="Copy link" title="Copy link">${I.copy}</button>
     </div>
@@ -179,10 +184,14 @@
     <dl class="detail-meta">
       <div><dt>Version</dt><dd>${m.version}</dd></div>
       <div><dt>File size</dt><dd>${m.size}</dd></div>
+      <div><dt>Mod type</dt><dd>${type.name}</dd></div>
+      <div><dt>Game</dt><dd>${m.game}</dd></div>
       <div><dt>Last updated</dt><dd>${m.updated}</dd></div>
+      <div><dt>Published</dt><dd>${m.published}</dd></div>
       <div><dt>Category</dt><dd>${cat.name}</dd></div>
       <div><dt>Downloads</dt><dd>${fmtFull(m.downloads)}</dd></div>
-      <div><dt>License</dt><dd>Free · Attribution</dd></div>
+      <div><dt>License</dt><dd>${m.premium ? "Premium · included with plan" : "Free · Attribution"}</dd></div>
+      <div><dt>Access</dt><dd>${m.premium ? "Premium" : "Free"}</dd></div>
     </dl>
 
     <div class="detail-tags">
@@ -357,7 +366,7 @@
     <div class="panel">
       <div class="panel__head"><h3 style="font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)">Requirements</h3></div>
       <ul class="side-list">
-        <li>${I.gamepad}<span>Base game<br><strong>${m.game}</strong></span></li>
+        <li>${I.gamepad}<span>Base game<br><strong>${game ? `<a href="game.html?id=${game.id}" style="color:inherit">${m.game}</a>` : m.game}</strong></span></li>
         <li>${I.shield}<span>Game version<br><strong>Latest patch</strong></span></li>
         <li>${I.file}<span>Free disk space<br><strong>${m.size}</strong></span></li>
         <li>${I.bolt}<span>Recommended GPU<br><strong>GTX 1060 / RX 580</strong></span></li>

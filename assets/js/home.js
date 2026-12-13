@@ -27,6 +27,12 @@
     if (root) root.innerHTML = CATEGORIES.map((c, i) => MV.categoryCard(c, i)).join("");
   }
 
+  function renderGames() {
+    const root = $("#homeGameGrid");
+    if (!root || typeof GAMES === "undefined") return;
+    root.innerHTML = topGames(8).map((g, i) => MV.gameCard(g, i)).join("");
+  }
+
   function renderAuthors() {
     const root = $("#authorGrid");
     if (root) root.innerHTML = AUTHORS.map((a, i) => MV.authorCard(a, i)).join("");
@@ -73,6 +79,7 @@
 
   renderPopular("trending");
   renderCategories();
+  renderGames();
   renderAuthors();
   renderReleases();
   initTabs();
