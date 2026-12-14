@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About MODVERSE — the modding universe, unified</title>
+  <meta name="description" content="Why MODVERSE exists, how the marketplace is built, the values behind it and the team maintaining the catalogue.">
+  <meta name="theme-color" content="#07070b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/overlays.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="MODVERSE home">
+        <span class="logo-mark"><span>M</span></span>
+        <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="explore.html">Explore</a>
+        <a class="nav-link" href="games.html">Games</a>
+        <a class="nav-link" href="index.html#categories">Categories</a>
+        <a class="nav-link" href="authors.html">Creators</a>
+        <a class="nav-link" href="premium.html">Premium</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-trigger" data-search-open aria-label="Search mods">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span>Search mods</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn search-icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a class="btn btn--ghost btn--sm signin-btn" href="auth.html">Sign in</a>
+        <a class="btn btn--primary btn--sm" href="upload.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <span class="btn-label">Upload mod</span>
+        </a>
+        <button class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav container" aria-label="Mobile">
+      <a href="explore.html" data-nav>Explore mods <span>→</span></a>
+      <a href="games.html" data-nav>Games <span>→</span></a>
+      <a href="index.html#categories">Categories <span>→</span></a>
+      <a href="authors.html">Creators <span>→</span></a>
+      <a href="premium.html">Premium <span>→</span></a>
+      <a href="upload.html">Upload a mod <span>→</span></a>
+      <a class="btn btn--primary" href="explore.html">Start exploring</a>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>About</span>
+        </nav>
+        <div class="about-hero__grid">
+          <div class="about-hero__copy">
+            <span class="eyebrow">Our story</span>
+            <h1 class="page-title">Built by players.<br>For the worlds they<br>refuse to leave.</h1>
+            <p>MODVERSE started as a spreadsheet. Five friends, 300 mod links, one shared frustration: every game community kept its best work behind a different forum, a dead mirror or a 40-page thread. We wanted one catalogue that treated modding as a craft, not a file dump.</p>
+            <p>Today the concept covers 47 game libraries and 238 demo mods across eleven mod types. This build is a college project: a complete, honest front end with local accounts and browser storage instead of a real backend.</p>
+            <div class="about-hero__actions">
+              <a class="btn btn--primary" href="explore.html">
+                Explore the catalogue
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="authors.html">Meet the creators</a>
+            </div>
+          </div>
+          <div class="about-hero__panel" data-reveal>
+            <h3>MODVERSE at a glance</h3>
+            <div class="about-facts">
+              <div class="about-fact"><strong data-counter="240">240</strong><span>Demo mods</span></div>
+              <div class="about-fact"><strong data-counter="47">47</strong><span>Game libraries</span></div>
+              <div class="about-fact"><strong data-counter="9">9</strong><span>Demo creators</span></div>
+              <div class="about-fact"><strong data-counter="208.4" data-suffix="M" data-decimals="1">208.4M</strong><span>Demo downloads</span></div>
+            </div>
+            <p style="margin-top:14px;font-size:.64rem;color:var(--muted-2);line-height:1.6">Figures describe the fictional marketplace presented in this demo. Counters animate once when scrolled into view.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">What we optimise for</span>
+            <h2 class="section-title">Three rules, <em>no exceptions</em></h2>
+          </div>
+          <p class="section-sub">Every product decision is checked against these. If a feature makes the catalogue harder to trust, it does not ship.</p>
+        </div>
+        <div class="about-values">
+          <article class="about-value" data-reveal>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5 20 6v6c0 5-3.4 8.3-8 9.5C7.4 20.3 4 17 4 12V6l8-3.5Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Trust is the product</h3>
+            <p>Scanned files, published checksums, real changelogs and visible compatibility notes. A download page should tell you what happens before you click, not after.</p>
+          </article>
+          <article class="about-value" data-reveal style="--reveal-delay:70ms">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span>
+            <h3>Creators are first-class</h3>
+            <p>Profiles, bios, badges, follower counts and a public creator page. Credit is not a line of grey text at the bottom of a file listing — it is the front door.</p>
+          </article>
+          <article class="about-value" data-reveal style="--reveal-delay:140ms">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+            <h3>Fast beats clever</h3>
+            <p>Static pages, local cover art and no heavyweight framework for a catalogue that mostly needs to render cards quickly. Accessibility, keyboard support and reduced motion are part of the baseline.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="about-hero__grid" style="align-items:start">
+          <div>
+            <span class="eyebrow">The path here</span>
+            <h2 class="section-title" style="margin-bottom:24px">From spreadsheet<br>to <em>marketplace</em></h2>
+            <div class="about-timeline">
+              <div class="about-step">
+                <span>2019 · The spreadsheet</span>
+                <strong>300 links, one shared doc</strong>
+                <p>A private list of working mods for GTA, Skyrim and The Sims. The rule was simple: if a link died, it got replaced the same week.</p>
+              </div>
+              <div class="about-step">
+                <span>2021 · First public beta</span>
+                <strong>Games, categories and creator pages</strong>
+                <p>The spreadsheet became a browsable catalogue with verified creator profiles. 4,000 mods and the first moderation guidelines shipped in the same release.</p>
+              </div>
+              <div class="about-step">
+                <span>2023 · Premium vault</span>
+                <strong>A sustainable creator fund</strong>
+                <p>Optional subscriptions funded early-access releases and toolkits, with revenue shared back to creators. No paywalls on existing free mods.</p>
+              </div>
+              <div class="about-step">
+                <span>2026 · This demo</span>
+                <strong>47 libraries, 240 mods, local accounts</strong>
+                <p>A complete front-end rebuild for a college project: real cover art, working search, ratings, favorites, notifications and a creator studio backed by LocalStorage.</p>
+              </div>
+            </div>
+          </div>
+          <div class="profile-panel">
+            <div class="profile-panel__head"><h2>How the demo works</h2><span>Transparency</span></div>
+            <div class="prose">
+              <p><strong>No backend.</strong> Accounts, uploads, favorites and notifications are stored in your browser. Passwords are hashed before storage, but this is not production security.</p>
+              <p><strong>No fake payments.</strong> Premium plans activate instantly and cost nothing. Downloads simulate progress and state that the archive is a demo build.</p>
+              <p><strong>No third-party tracking.</strong> The only external request is Google Fonts. Game covers are bundled locally from official store art.</p>
+            </div>
+            <a class="btn btn--ghost btn--sm btn--block" style="margin-top:16px" href="faq.html">Read the full FAQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">The humans</span>
+            <h2 class="section-title">Small team, <em>long backlog</em></h2>
+          </div>
+          <p class="section-sub">Four people keep the catalogue, the moderation queue and the design system moving. Everyone still mods their own games on the weekend.</p>
+        </div>
+        <div class="about-team">
+          <article class="team-card" data-reveal><span class="avatar" style="--a1:#a855f7;--a2:#6366f1">IM</span><strong>Ilya Marchetti</strong><span>Founder &amp; product</span><p>Started the spreadsheet. Now writes the roadmap and argues about load-order UX.</p></article>
+          <article class="team-card" data-reveal style="--reveal-delay:60ms"><span class="avatar" style="--a1:#22d3ee;--a2:#2563eb">SO</span><strong>Sana Okoro</strong><span>Head of community</span><p>Runs creator onboarding, moderation policy and the weekly drop newsletter.</p></article>
+          <article class="team-card" data-reveal style="--reveal-delay:120ms"><span class="avatar" style="--a1:#f472b6;--a2:#8b5cf6">DV</span><strong>Dmitri Voss</strong><span>Engineering lead</span><p>Built the static catalogue, the local store and the search index. Allergic to unnecessary dependencies.</p></article>
+          <article class="team-card" data-reveal style="--reveal-delay:180ms"><span class="avatar" style="--a1:#34d399;--a2:#0ea5e9">RK</span><strong>Rhea Kapoor</strong><span>Trust &amp; safety</span><p>Reviews reports, keeps the virus-scan promises honest and maintains the takedown process.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="about-cta">
+          <span class="eyebrow" style="justify-content:center">Join in</span>
+          <h2>Your next world is one install away.</h2>
+          <p>Browse the catalogue, save a few favorites, or publish the mod you have been sitting on. The whole flow works in this browser.</p>
+          <a class="btn btn--primary" href="explore.html">Explore mods</a>
+          <a class="btn btn--ghost" href="upload.html">Publish a mod</a>
+          <p style="margin-top:22px;font-size:.66rem;color:var(--muted-2)">Contact: hello@modverse.demo · Community: Discord · Press: press@modverse.demo</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark"><span>M</span></span>
+            <span class="logo-word">MODVERSE<small>MOD MARKETPLACE</small></span>
+          </a>
+          <p>The international marketplace for game modifications. Built by players, for players — and the worlds they refuse to leave.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 5.3A16.9 16.9 0 0 0 15.1 4l-.3.6a12.6 12.6 0 0 1 3.7 1.4 12.5 12.5 0 0 0-10.9 0A12.6 12.6 0 0 1 11.2 4l-.3-.6a16.9 16.9 0 0 0-4.2 1.3C4.1 8.6 3.4 11.8 3.7 15a17 17 0 0 0 5.1 2.6l.7-1.1a10 10 0 0 1-1.8-.9l.4-.3a12 12 0 0 0 10 0l.4.3c-.6.4-1.2.7-1.8.9l.7 1.1A17 17 0 0 0 23 15c.3-3.2-.4-6.4-3.7-9.7ZM9.5 13.3c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Zm5 0c-.8 0-1.5-.7-1.5-1.6s.7-1.6 1.5-1.6 1.5.7 1.5 1.6-.7 1.6-1.5 1.6Z"/></svg></a>
+            <a href="#" aria-label="X" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg></a>
+            <a href="#" aria-label="YouTube" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3.2 3.2 0 0 0-2.2-2.3C19 4.4 12 4.4 12 4.4s-7 0-8.8.5A3.2 3.2 0 0 0 1 7.2 34 34 0 0 0 .5 12 34 34 0 0 0 1 16.8a3.2 3.2 0 0 0 2.2 2.3c1.8.5 8.8.5 8.8.5s7 0 8.8-.5a3.2 3.2 0 0 0 2.2-2.3A34 34 0 0 0 23.5 12 34 34 0 0 0 23 7.2ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+            <a href="#" aria-label="Twitch" data-demo-toast data-message="Community links are disabled in this demo build."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.3 2 2.5 6.3V20h5v3h3l3-3h4.5L23 15V2H4.3Zm16.4 12-3.5 3.5h-5L9 20.7V17H4.8V4h15.9v10ZM15 7h2v6h-2V7Zm-5.5 0h2v6h-2V7Z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="explore.html">Explore mods</a>
+          <a href="games.html">Games</a>
+          <a href="explore.html">Categories</a>
+          <a href="explore.html?sort=newest">New releases</a>
+          <a href="premium.html">Premium</a>
+          <a href="upload.html">Upload a mod</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Creators</h4>
+          <a href="upload.html">Creator studio</a>
+          <a href="upload.html">Upload guidelines</a>
+          <a href="authors.html">Creator directory</a>
+          <a href="#" data-demo-toast data-message="Payout dashboard is part of the full product.">Payouts</a>
+          <a href="#" data-demo-toast data-message="Creator docs are part of the full product.">Documentation</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About MODVERSE</a>
+          <a href="faq.html">FAQ &amp; help</a>
+          <a href="#" data-demo-toast data-message="Press kit is not part of this demo.">Press kit</a>
+          <a href="#" data-demo-toast data-message="Contact form is not part of this demo.">Contact</a>
+        </div>
+
+        <div class="footer-news">
+          <h4>Weekly drop</h4>
+          <p>One email every Friday. The five mods worth reinstalling your game for.</p>
+          <form class="news-form" data-newsletter>
+            <input type="email" placeholder="you@example.com" aria-label="Email address" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </form>
+          <p style="margin-top:10px;font-size:.64rem">No spam. Unsubscribe in one click.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MODVERSE. College demo project — not affiliated with any game publisher.</span>
+        <div class="footer-bottom__links">
+          <a href="#" data-demo-toast data-message="Terms are part of the full product.">Terms</a>
+          <a href="#" data-demo-toast data-message="Privacy policy is part of the full product.">Privacy</a>
+          <a href="#" data-demo-toast data-message="DMCA page is part of the full product.">DMCA</a>
+          <a href="#" data-demo-toast data-message="Status page is part of the full product.">Status</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-mega" aria-hidden="true">MODVERSE</div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/authors-data.js"></script>
+  <script src="assets/js/games-data.js"></script>
+  <script src="assets/js/covers.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+</body>
+</html>

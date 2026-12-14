@@ -1,7 +1,7 @@
 /* ==========================================================================
    MODVERSE — game libraries & generated catalogue
-   Every game ships with 5–8 demo mods. All content is fictional.
-   Loaded after data.js, before ui.js.
+   Each library gets a hand-written seed list or reuses the launch mods for
+   that game. All content is fictional. Loaded after data.js, before ui.js.
    ========================================================================== */
 
 /* ------------------------------ mod types ------------------------------ */
@@ -518,6 +518,78 @@ const GAMES = [
       ["Zombie: Nightfall", "modes", "Night-focused infected with hordes and dark interiors."],
       ["Survival: Realism", "gameplay", "Temperature, nutrition, disease and stamina rework."]
     ]
+  },
+  {
+    id: "elden-ring", name: "Elden Ring", year: 2022, dev: "FromSoftware",
+    genres: "RPG · Soulslike", genre: "rpg", glyph: "ER", pop: 9, tag: "Lands Between",
+    colors: ["#fbbf24", "#422006", "#a3a3a3"],
+    tagline: "The Lands Between, reforged — sharper grace, stranger dungeons and builds that finally work."
+  },
+  {
+    id: "baldurs-gate-3", name: "Baldur's Gate 3", year: 2023, dev: "Larian Studios",
+    genres: "RPG · Turn-based", genre: "rpg", glyph: "BG3", pop: 9, tag: "Faerûn",
+    colors: ["#a855f7", "#312e81", "#f43f5e"],
+    tagline: "Faerûn after the credits roll — new classes, deeper companions and a thousand more bad ideas."
+  },
+  {
+    id: "starfield", name: "Starfield", year: 2023, dev: "Bethesda Game Studios",
+    genres: "RPG · Sci-fi", genre: "rpg", glyph: "SF", pop: 8, tag: "Settled Systems",
+    colors: ["#60a5fa", "#1e1b4b", "#f97316"],
+    tagline: "A thousand planets, one better ship. Rebuilt spaceflight, denser cities and real exploration."
+  },
+  {
+    id: "the-witcher-3", name: "The Witcher 3", year: 2015, dev: "CD Projekt Red",
+    genres: "RPG · Fantasy", genre: "rpg", glyph: "W3", pop: 9, tag: "Velen",
+    colors: ["#fbbf24", "#78350f", "#2dd4bf"],
+    tagline: "Velen in the rain, Skellige in the storm — the Continent with modern lighting and combat."
+  },
+  {
+    id: "hogwarts-legacy", name: "Hogwarts Legacy", year: 2023, dev: "Avalanche Software",
+    genres: "RPG · Adventure", genre: "rpg", glyph: "HL", pop: 8, tag: "Hogwarts",
+    colors: ["#fbbf24", "#1e3a8a", "#a78bfa"],
+    tagline: "The castle after dark — richer spells, denser halls and secrets the map never showed."
+  },
+  {
+    id: "dark-souls-3", name: "Dark Souls III", year: 2016, dev: "FromSoftware",
+    genres: "RPG · Soulslike", genre: "rpg", glyph: "DS3", pop: 8, tag: "Lothric",
+    colors: ["#f59e0b", "#292524", "#94a3b8"],
+    tagline: "Lothric burns again. New weapons, restored areas and bosses tuned for returning Ashen Ones."
+  },
+  {
+    id: "cities-skylines-2", name: "Cities: Skylines II", year: 2023, dev: "Colossal Order",
+    genres: "Strategy · City builder", genre: "strategy", glyph: "CS2", pop: 7, tag: "City builder",
+    colors: ["#38bdf8", "#0c4a6e", "#a3e635"],
+    tagline: "Build up, build down, build weird. Denser downtowns and transit that finally makes sense."
+  },
+  {
+    id: "factorio", name: "Factorio", year: 2020, dev: "Wube Software",
+    genres: "Strategy · Automation", genre: "strategy", glyph: "FAC", pop: 8, tag: "Nauvis",
+    colors: ["#f97316", "#1c1917", "#38bdf8"],
+    tagline: "The factory must grow — deeper veins, smarter logistics and one more unnecessary train."
+  },
+  {
+    id: "palworld", name: "Palworld", year: 2024, dev: "Pocketpair",
+    genres: "Survival · Creature collector", genre: "survival", glyph: "PW", pop: 9, tag: "Palpagos",
+    colors: ["#38bdf8", "#15803d", "#fbbf24"],
+    tagline: "Palpagos with more pals, harder bases and automation that respects your weekend."
+  },
+  {
+    id: "silent-hill-2-remake", name: "Silent Hill 2 Remake", year: 2024, dev: "Bloober Team",
+    genres: "Horror · Survival", genre: "horror", glyph: "SH2", pop: 8, tag: "Silent Hill",
+    colors: ["#94a3b8", "#1e293b", "#ef4444"],
+    tagline: "The fog is thicker now. Rebuilt tension, restored sound design and new reasons to look back."
+  },
+  {
+    id: "doom-eternal", name: "DOOM Eternal", year: 2020, dev: "id Software",
+    genres: "Shooter · FPS", genre: "shooter", glyph: "DE", pop: 8, tag: "Hell",
+    colors: ["#f97316", "#7f1d1d", "#facc15"],
+    tagline: "Rip and tear, but louder. New arenas, heavier riffs and a slayer that never touches the floor."
+  },
+  {
+    id: "total-war-warhammer-3", name: "Total War: Warhammer III", year: 2022, dev: "Creative Assembly",
+    genres: "Strategy · Warhammer", genre: "strategy", glyph: "TW3", pop: 7, tag: "Warhammer",
+    colors: ["#a855f7", "#1e1b4b", "#fbbf24"],
+    tagline: "Immortal Empires, rebalanced — new factions, bolder campaigns and battles worth the load time."
   }
 ];
 
@@ -528,8 +600,8 @@ const GAME_ALIASES = {
   "gta-vice-city": "gta vc vice city",
   "gta-iii": "gta 3 iii liberty city",
   "gta-iv": "gta 4 iv liberty city",
-  "gta-v": "gta 5 v los santos",
-  "gta-vi": "gta 6 vi vice coast leonida",
+  "gta-v": "gta 5 v grand theft auto los santos",
+  "gta-vi": "gta 6 vi grand theft auto vice coast leonida",
   "counter-strike-2": "cs2 csgo counter strike",
   "csgo": "cs go csgo counter strike global offensive",
   "garrys-mod": "gmod garry mod",
@@ -557,7 +629,19 @@ const GAME_ALIASES = {
   "project-zomboid": "pz project zomboid knox",
   "valheim": "valheim viking",
   "ark-survival-evolved": "ark survival evolved dinosaur",
-  "dayz": "dayz chernarus"
+  "dayz": "dayz chernarus",
+  "elden-ring": "elden ring er lands between fromsoftware",
+  "baldurs-gate-3": "baldurs gate 3 bg3 faerun larian",
+  "starfield": "starfield bethesda settled systems",
+  "the-witcher-3": "witcher 3 wild hunt geralt the witcher",
+  "hogwarts-legacy": "hogwarts legacy harry potter",
+  "dark-souls-3": "dark souls 3 ds3 lothric",
+  "cities-skylines-2": "cities skylines 2 cs2 city builder",
+  "factorio": "factorio factory automation",
+  "palworld": "palworld pals palpagos",
+  "silent-hill-2-remake": "silent hill 2 sh2 remake",
+  "doom-eternal": "doom eternal slayer hell",
+  "total-war-warhammer-3": "total war warhammer 3 tw wh3 immortal empires"
 };
 
 GAMES.forEach((g) => { g.alias = GAME_ALIASES[g.id] || ""; });

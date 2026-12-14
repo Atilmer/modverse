@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -29,7 +29,7 @@
         <a class="nav-link" href="games.html">Games</a>
         <a class="nav-link" href="index.html#categories">Categories</a>
         <a class="nav-link" href="index.html#creators">Creators</a>
-        <a class="nav-link" href="index.html#premium">Premium</a>
+        <a class="nav-link" href="premium.html">Premium</a>
       </nav>
       <div class="header-actions">
         <button class="search-trigger" data-search-open aria-label="Search mods">
@@ -40,7 +40,7 @@
         <button class="icon-btn search-icon-btn" data-search-open aria-label="Search">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
-        <button class="btn btn--ghost btn--sm signin-btn" data-demo-toast data-message="Demo mode: accounts are disabled in this showcase build.">Sign in</button>
+        <a class="btn btn--ghost btn--sm signin-btn" href="auth.html">Sign in</a>
         <a class="btn btn--primary btn--sm" href="upload.html">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m7 8 5-5 5 5"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
           <span class="btn-label">Upload mod</span>
@@ -55,7 +55,7 @@
       <a href="games.html" data-nav>Games <span>→</span></a>
       <a href="index.html#categories">Categories <span>→</span></a>
       <a href="index.html#creators">Creators <span>→</span></a>
-      <a href="index.html#premium">Premium <span>→</span></a>
+      <a href="premium.html">Premium <span>→</span></a>
       <a href="upload.html">Upload a mod <span>→</span></a>
       <a class="btn btn--primary" href="upload.html">Start publishing</a>
     </nav>
@@ -85,21 +85,21 @@
           <a href="games.html">Games</a>
           <a href="index.html#categories">Categories</a>
           <a href="explore.html?sort=newest">New releases</a>
-          <a href="index.html#premium">Premium</a>
+          <a href="premium.html">Premium</a>
           <a href="upload.html">Upload a mod</a>
         </div>
         <div class="footer-col">
           <h4>Creators</h4>
           <a href="upload.html">Creator studio</a>
           <a href="upload.html">Upload guidelines</a>
-          <a href="index.html#creators">Leaderboard</a>
+          <a href="authors.html">Creator directory</a>
           <a href="#" data-demo-toast data-message="Payout dashboard is part of the full product.">Payouts</a>
           <a href="#" data-demo-toast data-message="Creator docs are part of the full product.">Documentation</a>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
-          <a href="#" data-demo-toast data-message="About page is not part of this demo.">About MODVERSE</a>
-          <a href="#" data-demo-toast data-message="Careers page is not part of this demo.">Careers</a>
+          <a href="about.html">About MODVERSE</a>
+          <a href="faq.html">FAQ &amp; help</a>
           <a href="#" data-demo-toast data-message="Press kit is not part of this demo.">Press kit</a>
           <a href="#" data-demo-toast data-message="Contact form is not part of this demo.">Contact</a>
         </div>
@@ -129,7 +129,11 @@
   </footer>
 
   <script src="assets/js/data.js"></script>
+
+  <script src="assets/js/authors-data.js"></script>
   <script src="assets/js/games-data.js"></script>
+  <script src="assets/js/covers.js"></script>
+  <script src="assets/js/store.js"></script>
   <script src="assets/js/ui.js"></script>
   <script src="assets/js/mod.js"></script>
 </body>

@@ -451,6 +451,7 @@ kbd {
 }
 
 .mobile-nav a:hover { color: #fff; }
+.mobile-nav a[data-mobile-auth="register"] { color: var(--violet-soft); font-weight: 600; }
 .mobile-nav .btn { margin-top: 16px; }
 .mobile-nav .btn--primary { color: #fff; border-bottom: 0; justify-content: center; }
 .mobile-nav .btn--primary:hover { color: #fff; }

@@ -576,10 +576,10 @@ const MODS = [
 ];
 
 const PLATFORM_STATS = [
-  { value: 28410, suffix: "+", label: "Mods published", glyph: "❖" },
-  { value: 642, suffix: "", label: "Games supported", glyph: "◈" },
-  { value: 12800, suffix: "+", label: "Active creators", glyph: "✦" },
-  { value: 94.2, suffix: "M", label: "Total downloads", glyph: "↓", decimals: 1 }
+  { value: 240, suffix: "", label: "Demo mods", glyph: "❖" },
+  { value: 47, suffix: "", label: "Game libraries", glyph: "◈" },
+  { value: 9, suffix: "", label: "Demo creators", glyph: "✦" },
+  { value: 208.4, suffix: "M", label: "Demo downloads", glyph: "↓", decimals: 1 }
 ];
 
 const TICKER = [
@@ -599,7 +599,31 @@ function getMod(id) {
 }
 
 function getAuthor(id) {
-  return AUTHORS.find((a) => a.id === id);
+  const found = AUTHORS.find((a) => a.id === id);
+  if (found) return found;
+  if (typeof MVStore !== "undefined") {
+    const userAuthor = MVStore.getUserAuthor(id);
+    if (userAuthor) return userAuthor;
+    if (id === MVStore.USER_AUTHOR.id) return MVStore.USER_AUTHOR;
+  }
+  return {
+    id: id || "unknown",
+    name: "Unknown creator",
+    real: "Profile unavailable",
+    role: "Community creator",
+    mods: 0,
+    downloads: 0,
+    followers: 0,
+    rank: 99,
+    colors: ["#8b5cf6", "#22d3ee"],
+    bio: "This creator profile is not available in the demo.",
+    handle: "@unknown",
+    location: "Unknown",
+    joined: "2020",
+    socials: {},
+    badges: [],
+    isUser: false
+  };
 }
 
 function getCategory(id) {

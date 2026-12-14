@@ -53,13 +53,16 @@
         </nav>
 
         <div class="game-hero__grid">
-          <div class="game-cover" data-reveal>
-            ${MV.artBlock(g.colors, g.glyph, "", `
-              <div class="game-cover__badges">
-                <span class="badge badge--violet">${g.modCount} mods</span>
-                <span class="badge badge--push">${g.year}</span>
-              </div>
-            `, "art--wide")}
+          <div class="game-cover ${g.wide ? "game-cover--photo" : ""}" data-reveal>
+            ${g.wide
+              ? `<img class="game-cover__img" src="${g.wide}" alt="${g.name} cover art">
+                 <div class="game-cover__shade"></div>`
+              : MV.artBlock(g.colors, g.glyph, "", "", "art--wide")}
+            <div class="game-cover__badges">
+              <span class="badge badge--violet">${g.modCount} mods</span>
+              <span class="badge badge--push">${g.year}</span>
+            </div>
+            <div class="game-cover__title">${g.name}</div>
           </div>
 
           <div class="game-info" data-reveal style="--reveal-delay:100ms">
@@ -145,7 +148,7 @@
             <span class="eyebrow">Keep exploring</span>
             <h2 class="section-title" style="font-size:clamp(1.6rem,2.8vw,2.3rem)">More <em>libraries</em></h2>
           </div>
-          <a class="link-arrow" href="games.html">All 35 games ${I.arrowRight}</a>
+          <a class="link-arrow" href="games.html">All ${GAMES.length} games ${I.arrowRight}</a>
         </div>
         <div class="game-grid" id="gameRelated"></div>
       </div>
